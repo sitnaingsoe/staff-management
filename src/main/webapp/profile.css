@@ -1,0 +1,42 @@
+.proMother{
+    padding: 5px 20px;
+}
+.profileContainer{
+    border: 2px black solid;
+    width: 100%;
+    height: 75%;
+    background-color: aqua;
+    display: flex;
+}
+.personal{
+    width: 55%;
+    display:flex;
+}
+.personal h2{
+    opacity: 0.5;
+}
+.profileContainer div{
+    margin-left: 10px;
+    
+}
+.profileContainer p{
+    margin-bottom:20px;
+}
+.personDetailInfo{
+    background-color: chocolate;
+    width:50%;
+    height:100%;
+}
+.personlData{
+    background-color: cornflowerblue;
+    width:50%;
+    height:100%;
+}
+ p{
+    padding:10px 20px;
+}
+.certificate{
+    background-color: darkgreen;
+    width: 55%;
+    height:100%;
+}

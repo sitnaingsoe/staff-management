@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="profile.css">
+    <title>Document</title>
+    <style>
+        .lv div{
+            margin-bottom: 20px;
+            font-size: medium;
+        }
+        .lv ul{
+            list-style: none;
+            display: flex;
+        }
+        .lv li{
+            margin-left: 20px;
+            padding:5px;
+            opacity:0.7;
+        }
+       .work{
+        display: none;
+       }
+    </style>
+</head>
+<body>
+      <div class="header">
+        <div class="uni"><img src="photo/ucs.png" alt="ucs"><marquee><h1>UCSMTLA Staff Information System</h1></marquee> </div>
+       
+        <div class="adProfile">
+            <img src="photo/profile.png" alt="" class="adpicture">
+            <i class="fa-solid fa-ellipsis-vertical  gg"></i>
+        <div class="menuItem">
+          <h3><i class="fa-regular fa-user"></i>&nbsp;<span>Profile</span></h3>
+          <div><i class="fa-regular fa-image"></i><span>Upload Profile</span></div>
+          <div><i class="fa-solid fa-shield-halved"></i><span>Change password</span></div>
+          <div><i class="fa-solid fa-book"></i><span>Terms of Policy</span></div>
+          <div><i class="fa-solid fa-question"></i>&nbsp;<span>About</span></div>
+        </div>
+    
+        </div>
+    </div>
+    <div class="parent">
+           <div class="childOne">
+                <div class="logoContainer"><img src="photo/logo.png" alt="LoGo" class="bat"> <h1>Staff</h1></div>
+            <div class="pt"> 
+                <ul id="sd">
+                    <a href="staffProfile.jsp" class="loginPage"><li><i class="fa-solid fa-file"></i><p class="login">Profile</p></li></a>
+                 <a href="staffLeaveForm.jsp" class="loginPage"><li><i class="fa-solid fa-code-pull-request"></i><p class="login">Leave Request</p></li></a>
+                 <a href="Staffstatus.jsp" class="loginPage"><li><i class="fa-solid fa-wrench"></i><p class="login">Status</p></li></a>        
+                 <a href="Home.jsp" class="loginPage"><li><i class="fa-solid fa-right-from-bracket"></i><p class="login"> Logout</p></li></a>
+                </ul>
+            </div>
+        </div>
+        <div class="childTwo proMother">
+            <h3> Details</h3>
+            <div class="profileContainer">
+                <div class="personal">
+                <div class="personDetailInfo">
+                    <h2>Personal Detail:</h2>
+                    <p>Name : <%=ss.getSname() %></p>
+                    <p>E-mail :<%=ss.getEmail() %>
+                    </p>
+                    <p>Date of Birth : <%=ss.getDob() %>
+                    </p>
+                    <p>Address :<%=ss.getAddress() %>
+                    </p>
+                    <p>Phone : <%=ss.getPhone() %>
+                    </p>
+                    <p>status : <%=ss.getStatus() %>
+                    </p>
+                    <p>Gender :<%=ss.getGender() %>
+                    </p>
+                    <p>Religion : <%=ss.getReligion() %>
+                    </p>
+                </div>
+                <div class="personlData">
+                    <h2>Work Detail</h2>
+                    <p>Department :<%=ss.getDeptname() %></p>
+                    <p>Salaries :<%=ss.getSalary() %></p>
+                    <p>Experience :<%=ss.getExperience() %></p>
+                    <p>Date of Birth </p>
+                    <p>Date of haired : <%=ss.getDatehired() %> </p>
+                </div>
+                </div>
+                <div class="certificate"></div>
+
+            </div>
+
+          </div>
+          </div>
+          </body>
+          </html>

@@ -1,0 +1,472 @@
+body,html{
+    margin: 0;
+    padding: 0;
+    background-color: rgb(0, 0, 0);
+    }
+.parent{
+    display: flex;
+    height:100vh;
+    width:100%;
+    overflow-x: hidden;
+}
+.childOne{
+    width:17%;
+    height: 100%;
+    background-color:#fff;
+    position:fixed;
+    margin:1px 5px;
+    border-radius: 5px;
+}
+
+.childOne i{
+    font-size:18px;
+}
+.pt ul{
+    padding-inline-start: 10px;
+}
+
+.img{
+    background-color: red;
+    width:20%;
+    margin: 10px 60px 60px;
+}
+.ad_pf{
+    display: flex;
+    justify-content:space-around;
+}
+
+.childTwo{
+    position: relative;
+    margin-left:18%;
+    width: 100%;
+    border-radius: 5px;
+    border: 1px rgb(194, 189, 189) solid;
+    background-color:#ffffffef;
+    height:auto;
+    margin-top: 2px;
+    overflow-y: scroll;
+}
+.login{
+    width: 100%;
+    height: auto;
+    padding: 10px;
+    font-size: 15px;
+    margin-bottom: 0px;
+    background:0px;
+    color:black;
+    border: 0px;
+}
+.login span{
+    margin-left:10%;
+    margin-bottom: 10px;
+}
+.loginPage{
+    text-decoration: none;
+}
+.adLogin{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
+}
+.adLogin form{
+    background-color: aliceblue;
+    padding: 40px;
+}
+.rp{
+    display: inline;
+}
+.pw{
+    float: right;
+}
+.pf{
+    display: flex;
+    height:auto;
+    margin: 5px;
+    font-size: medium;
+    font-weight: 400;
+}
+.pfChild{
+    width: 33%;
+    
+    margin-left: 5px;
+}
+.pf input,label,textarea,select{
+    display:block;
+    margin:5px;
+}
+.rd{
+    display: inline-block;
+}
+.fone{
+    position: relative;
+    height:auto;
+    margin-bottom: 10px;
+}
+legend{
+    font-size: larger;
+    font-weight: 400;
+}
+.lv-tb {
+    margin-top:70px;
+    font-family: arial, sans-serif;
+    border-collapse: collapse;
+    width: 100%;
+    border-color: #fff;
+  }
+  
+  td, th {
+    border: 1px solid #dddddd;
+    text-align: center;
+    padding: 8px;
+  }
+  .staffListTb{
+    margin-top: 30px;
+    font-family: arial, sans-serif;
+    border-collapse: collapse;
+    width: 100%;
+    border-color: #fff;
+    overflow-x: scroll;
+  }
+  .footer{
+    position: absolute;
+    left: 0px;
+    bottom: 0px;
+    width: 96.8%;
+    background-color:rgba(48, 154, 225, 0.864);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+
+  }
+  .user{
+    border-radius: 50%;
+  }
+  .footer input{
+    background-color:#fff;
+    color: black;
+    margin-left: 5px;
+    border-radius: 4px;
+  }
+  .btn{
+    float: right;
+    padding: 5px 40px;
+    margin:20px 40px;
+    border: 0px #fff ;
+    border-radius: 50%;
+  }
+  
+  .childTwo h1{
+  	margin:10px 10px 0px 0px;
+    font-weight: lighter;
+    opacity: 0.7;
+  }
+.dp , .lv{
+    background-color: rgb(227, 242, 255);
+    padding:10px;
+    margin:10px;
+    border-top: 5px #1b7bc4 solid;
+    height: auto;
+}
+.dp  h3 , .vs h3{
+    padding:0px 10px;
+    opacity:0.7;
+    margin:0;
+}
+.dp input[type="text"]{
+    width: 80%;
+    height:30px;
+    display:block;
+    margin:10px 0px;
+}
+.dp input[type="submit"]{
+    position: relative;
+    left:75.5%;
+    padding:7px;
+    background-color: rgb(40, 36, 36);
+    color:#fff;
+}
+.dash{
+    display: flex;
+}
+.dash .d1 {
+    background: #347a7a;
+    color: #fff;
+    text-align: center;
+    margin: 10px;
+    width: 30%;
+    height: 180px;
+}
+.d1 a{
+    text-decoration:none;
+    color: #fff;
+}
+.lf{
+    width:50%;
+}
+.lf input{
+    width:80%;
+    height: 30px;
+}
+.ls{
+    margin:20px 0px 10px;
+    padding: 5px 20px;
+    position: relative;
+    left :92%;
+}
+#pe{
+    background-color: green;
+    color:#fff;
+    padding: auto;
+    border-radius: 3px;
+    border-color: #dddddd;
+}
+#rj{
+    background-color: red;   
+    color:#fff;
+    padding: auto;
+    border-radius: 3px;
+    border-color: #dddddd;
+}
+.inf{
+    width: 97.8%;
+    background-color: rgb(59, 189, 126);
+    padding: auto;
+    font-size: 1.2rem;
+    text-align: center;
+    position: relative;
+    bottom: -10px;
+    padding:2px;
+}
+.ft{
+    width: 100%;
+    padding: 10px;
+    background-color: rgb(239, 232, 232);
+    text-align: center;
+
+}
+#ed{
+    background-color: green;
+    color: #dddddd;
+    font-weight: bold;
+}
+#de{
+    background-color: red;
+    color: #dddddd;
+    font-weight: bold;
+}
+.rs{
+    padding:40px;
+}
+.type,.typelogin{ 
+    background-image:url(photo/w.jpg);
+    background-size:100% 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+.type div{
+    padding: 5px 30px;
+    display: flex;
+    justify-content: space-evenly;
+    width:100px;
+    height:100px;
+}
+.type img[alt="adm"]{
+    width: 100%;
+    border-radius: 50%;
+}
+.type img[alt="user"]{
+    width:100%;
+}
+.sh{
+    margin-left: 10px;
+    width: 100%;
+}
+.sh input{
+    height: 20px;
+    padding: 5px 10px;
+    width: 80%;
+    outline: none;
+    
+}
+.pt{
+    margin-top:40px;
+}
+#sd{
+    list-style: none;
+}
+#sd li {
+    height: 60px;
+    color:black;
+    direction:ltr;
+    display: flex;
+    padding:5px 20px;
+}
+#sd li:hover{
+    background-color: gray;
+}
+.bat{
+    width:50px;
+    height:40px;
+    margin-top:40px;
+    margin-right: 30px;
+    display: inline-block;
+}
+.logoContainer{
+    display: flex;
+    padding:0px 20px;
+}
+.logoContainer h1{
+    padding-top:15px;
+}
+#sd i{
+    padding-top: 27px;
+    margin-right: 10px;
+}
+#sd li p{
+    font-size:18px;
+    margin-bottom: 20px;
+}
+/*---Header-- */
+
+.header{
+    background-color:rgb(0, 128, 255);
+    color: #fff;
+    width: 100%;
+    z-index: 1;
+    padding:5px;
+    position: sticky;
+    top:0px;
+    display: flex;
+    justify-content:space-between;
+}
+.adpicture{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+.searchBar{
+    margin-top: 7px;
+    padding: 5px;
+    background-color: #fff;
+}
+.formContainer{
+    margin-top: 5px;
+}
+.searchBar input{
+    outline: none;
+    width: 400px;
+    padding-left: 10px;
+    border: 2px #fff solid;
+}
+.searchBar button{
+    background-color: #fff;
+    border: 2px #fff solid;
+    margin-right:7px;
+}
+.searchBar i{
+    font-size:19px;
+}
+.uni{
+    padding-left: 20px;
+    display:flex;
+}
+img[alt="ucs"]{
+    height: 80px;
+    margin-right:50px;
+}
+.uni h1{
+    font-style:italic ;
+}
+.adProfile{
+    padding: 10px 50px;
+    display: flex;
+}
+.fa-bars{
+    margin:13px;
+    font-size:25px;
+}
+
+/* close */
+
+.list{
+    position: relative;
+    display:flex;
+}
+.btnContainer{
+    margin-top: 20px;
+    position: relative;
+    left:75%;
+    cursor: pointer;
+    padding:20px;
+}
+.btnContainer button{
+   padding:5px;
+   font-size: medium;
+}
+.menuItem{
+    transition: all 3s ease;
+    display: none;
+    position:absolute;
+    border-radius: 4px;
+    right:64px; 
+    top:57px;
+    background-color: #fff;
+    color:black;
+    width:170px;
+    padding:20px;
+
+}
+.menuItem div{
+    margin-bottom: 8px;
+    padding: 5px;
+}
+.menuItem div span{
+    margin-left: 15px;
+}
+.menuItem div:hover{
+    background-color: gray;
+}
+.StaffStatus{
+    margin-top: 50px;
+    display:flex;
+    justify-content:space-evenly;
+}
+.barChart{
+background-color: darkgray;
+border-radius: 5px;
+}
+.sf-tb {
+    border-collapse: collapse;
+    width: 100%;
+    background-color: #fff;
+    border-radius: 5px;
+    height: auto;
+  }
+  
+  .sf-tb th,.sf-tb td {
+    text-align: left;
+    padding: 8px;
+  }
+  
+  .sf-tb tr:nth-child(even) {
+    background-color: #D6EEEE;
+  }
+  .sf-tb caption{
+    padding:20px;
+    text-align: center;
+    background-color:#466ec4;
+    color: #fff;
+    font-size: large;
+  }
+  .c-sf-tb{
+    padding:40px;
+  }
+  .gg{
+  margin:15px 0 20px 10px;
+  font-size:1.2rem;
+  }
+  
